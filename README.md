@@ -42,6 +42,7 @@
 <details>
 <summary><strong><a href="https://github.com/kubernetes-sigs/kueue">kubernetes-sigs/kueue</a></strong></summary>
 
+- [Refactor cmd/kueue main.go for unit testing](https://github.com/kubernetes-sigs/kueue/pull/19568)
 - [Clarify generated-section release note insertion](https://github.com/kubernetes-sigs/kueue/pull/19008)
 - [docs(keps): align configurable preemption eviction statistics with implementation](https://github.com/kubernetes-sigs/kueue/pull/16324)
 - [tas: evaluate ExceedsShare without upward rounding](https://github.com/kubernetes-sigs/kueue/pull/15862)
@@ -328,6 +329,15 @@
 
 - [fix: add fallback for missing minister names in MinistryCard](https://github.com/LDFLK/openginxplore/pull/208)
 - [GH-160: fix: add a way to exit the search results view](https://github.com/LDFLK/openginxplore/pull/207)
+
+</details>
+
+<details>
+<summary><strong><a href="https://github.com/LFDT-Lockness/cggmp21">LFDT-Lockness/cggmp21</a></strong></summary>
+
+- [test(signing): use E::Digest for DataToSign and add verifier unit tests](https://github.com/LFDT-Lockness/cggmp21/pull/248)
+- [test(external-verifier): verify secp256r1 and secp384r1 with p256 and p384](https://github.com/LFDT-Lockness/cggmp21/pull/246)
+- [fix(key-share): reject duplicate VSS preimages outside first t](https://github.com/LFDT-Lockness/cggmp21/pull/245)
 
 </details>
 
