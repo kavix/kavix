@@ -33,6 +33,13 @@
 </details>
 
 <details>
+<summary><strong><a href="https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu">kubernetes-sigs/dra-driver-nvidia-gpu</a></strong></summary>
+
+- [docs: document ComputeDomain spec.channels, channelRef, and channel DeviceClass](https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu/pull/1660)
+
+</details>
+
+<details>
 <summary><strong><a href="https://github.com/kubernetes-sigs/inference-perf">kubernetes-sigs/inference-perf</a></strong></summary>
 
 - [Fix issue 732: circuit breaker edge cases and tests](https://github.com/kubernetes-sigs/inference-perf/pull/766)
@@ -384,6 +391,14 @@
 - [Fix deprecation warnings for re-exported symbols](https://github.com/pyrefly-org/pyrefly/pull/4577)
 - [Support semantic tokens for format specifiers in logging calls](https://github.com/pyrefly-org/pyrefly/pull/4003)
 - [Support multiple glob patterns in sub-config matches](https://github.com/pyrefly-org/pyrefly/pull/3516)
+
+</details>
+
+<details>
+<summary><strong><a href="https://github.com/Qiskit/qiskit-serverless">Qiskit/qiskit-serverless</a></strong></summary>
+
+- [client: add unit tests for function, serializers, job_event, serverless_error, and urls](https://github.com/Qiskit/qiskit-serverless/pull/2703)
+- [Add copyright notice at top of LICENSE](https://github.com/Qiskit/qiskit-serverless/pull/2701)
 
 </details>
 
