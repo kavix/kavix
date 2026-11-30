@@ -303,6 +303,20 @@
 #### Other Open Source Contributions
 
 <details>
+<summary><strong><a href="https://github.com/amazon-braket/amazon-braket-examples">amazon-braket/amazon-braket-examples</a></strong></summary>
+
+- [fix: migrate data-parallel QML training from smdistributed to PyTorch native DDP (#907)](https://github.com/amazon-braket/amazon-braket-examples/pull/992)
+
+</details>
+
+<details>
+<summary><strong><a href="https://github.com/amazon-braket/qiskit-braket-provider">amazon-braket/qiskit-braket-provider</a></strong></summary>
+
+- [test: add missing unit tests for target, primitive task, compilation, and qasm_context](https://github.com/amazon-braket/qiskit-braket-provider/pull/431)
+
+</details>
+
+<details>
 <summary><strong><a href="https://github.com/clencyc/LiveEdit">clencyc/LiveEdit</a></strong></summary>
 
 - [docs: add contributing guidelines and github templates](https://github.com/clencyc/LiveEdit/pull/20)
