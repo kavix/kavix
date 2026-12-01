@@ -49,6 +49,8 @@
 <details>
 <summary><strong><a href="https://github.com/kubernetes-sigs/kueue">kubernetes-sigs/kueue</a></strong></summary>
 
+- [[release-0.20] Refactor cmd/kueue main.go for unit testing](https://github.com/kubernetes-sigs/kueue/pull/20034)
+- [[release-0.20] Refactor cmd/kueue main.go for unit testing](https://github.com/kubernetes-sigs/kueue/pull/20031)
 - [Refactor cmd/kueue main.go for unit testing](https://github.com/kubernetes-sigs/kueue/pull/19568)
 - [Clarify generated-section release note insertion](https://github.com/kubernetes-sigs/kueue/pull/19008)
 - [docs(keps): align configurable preemption eviction statistics with implementation](https://github.com/kubernetes-sigs/kueue/pull/16324)
