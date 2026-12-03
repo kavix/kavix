@@ -295,6 +295,14 @@
 #### AI, Vision & Research
 
 <details>
+<summary><strong><a href="https://github.com/apache/airflow">apache/airflow</a></strong></summary>
+
+- [Add missing unit tests for Task SDK EventsTimetable](https://github.com/apache/airflow/pull/77958)
+- [Fix inverted presorted flag in Task SDK EventsTimetable](https://github.com/apache/airflow/pull/77956)
+
+</details>
+
+<details>
 <summary><strong><a href="https://github.com/facebookresearch/projectaria_tools">facebookresearch/projectaria_tools</a></strong></summary>
 
 - [Fix sample data paths to use gen1/mps_sample in Gen1 samples](https://github.com/facebookresearch/projectaria_tools/pull/396)
