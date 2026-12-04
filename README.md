@@ -49,6 +49,11 @@
 <details>
 <summary><strong><a href="https://github.com/kubernetes-sigs/kueue">kubernetes-sigs/kueue</a></strong></summary>
 
+- [Tests: reuse BeInvalidErrorWithMessage across core webhook tests](https://github.com/kubernetes-sigs/kueue/pull/20432)
+- [DRA: clean up firstAvailable claim charges and integration suite name](https://github.com/kubernetes-sigs/kueue/pull/20428)
+- [Tests: share BeInvalidErrorWithMessage webhook matcher](https://github.com/kubernetes-sigs/kueue/pull/20427)
+- [ElasticJobs: allow minCount reduction on scale-down for evicted or quota-reserved initial slices](https://github.com/kubernetes-sigs/kueue/pull/20426)
+- [ProvisioningRequest: populate RuntimeClass overhead on PodTemplate](https://github.com/kubernetes-sigs/kueue/pull/20425)
 - [[release-0.20] Refactor cmd/kueue main.go for unit testing](https://github.com/kubernetes-sigs/kueue/pull/20034)
 - [[release-0.20] Refactor cmd/kueue main.go for unit testing](https://github.com/kubernetes-sigs/kueue/pull/20031)
 - [Refactor cmd/kueue main.go for unit testing](https://github.com/kubernetes-sigs/kueue/pull/19568)
@@ -102,6 +107,14 @@
 </details>
 
 #### Developer Platforms & IDP
+
+<details>
+<summary><strong><a href="https://github.com/backstage/community-plugins">backstage/community-plugins</a></strong></summary>
+
+- [fix(copilot-backend): compute rolling active users for zero-activity days in scoped queries](https://github.com/backstage/community-plugins/pull/12610)
+- [fix(tech-insights-maturity): link System, Domain, and Group entities to /maturity-summary](https://github.com/backstage/community-plugins/pull/12609)
+
+</details>
 
 <details>
 <summary><strong><a href="https://github.com/guidewire-oss/teamhealthcheck">guidewire-oss/teamhealthcheck</a></strong></summary>
@@ -245,7 +258,7 @@
 <details>
 <summary><strong><a href="https://github.com/apple/container">apple/container</a></strong></summary>
 
-- [Add --filter label support to container ls (#2403)](https://github.com/apple/container/pull/2435)
+- [Add --label filtering support to container ls (#2403)](https://github.com/apple/container/pull/2435)
 - [perf(machine): fetch machines and default status concurrently in machine list](https://github.com/apple/container/pull/2214)
 - [Add `cp` support to `container machine`](https://github.com/apple/container/pull/2211)
 
@@ -297,6 +310,9 @@
 <details>
 <summary><strong><a href="https://github.com/apache/airflow">apache/airflow</a></strong></summary>
 
+- [Document Dag versioning behavior for historical Dag runs](https://github.com/apache/airflow/pull/78145)
+- [Add core.team_parallelism setting for per-team scheduler slot limits](https://github.com/apache/airflow/pull/78144)
+- [Pass use_legacy_sql=False in non-SQL BigQuery operators](https://github.com/apache/airflow/pull/78143)
 - [Add missing unit tests for Task SDK EventsTimetable](https://github.com/apache/airflow/pull/77958)
 - [Fix inverted presorted flag in Task SDK EventsTimetable](https://github.com/apache/airflow/pull/77956)
 
@@ -421,6 +437,10 @@
 <details>
 <summary><strong><a href="https://github.com/Qiskit/qiskit-serverless">Qiskit/qiskit-serverless</a></strong></summary>
 
+- [gateway: complete QUEUED jobs test in scheduler management commands (#2718)](https://github.com/Qiskit/qiskit-serverless/pull/2719)
+- [Docs: fix broken links in README.md (#2716)](https://github.com/Qiskit/qiskit-serverless/pull/2717)
+- [client: add unit tests for decorators, enums, loggers, and exception (#2714)](https://github.com/Qiskit/qiskit-serverless/pull/2715)
+- [Docs: add missing parameter descriptions in API docstrings (#1462)](https://github.com/Qiskit/qiskit-serverless/pull/2713)
 - [client: add unit tests for function, serializers, job_event, serverless_error, and urls](https://github.com/Qiskit/qiskit-serverless/pull/2703)
 - [Add copyright notice at top of LICENSE](https://github.com/Qiskit/qiskit-serverless/pull/2701)
 
