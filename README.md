@@ -49,6 +49,7 @@
 <details>
 <summary><strong><a href="https://github.com/kubernetes-sigs/kueue">kubernetes-sigs/kueue</a></strong></summary>
 
+- [[release-0.20] Tests: reuse BeInvalidErrorWithMessage across core webhook tests](https://github.com/kubernetes-sigs/kueue/pull/20517)
 - [Tests: reuse BeInvalidErrorWithMessage across core webhook tests](https://github.com/kubernetes-sigs/kueue/pull/20432)
 - [DRA: clean up firstAvailable claim charges and integration suite name](https://github.com/kubernetes-sigs/kueue/pull/20428)
 - [Tests: share BeInvalidErrorWithMessage webhook matcher](https://github.com/kubernetes-sigs/kueue/pull/20427)
