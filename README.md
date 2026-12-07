@@ -121,7 +121,7 @@
 <summary><strong><a href="https://github.com/backstage/community-plugins">backstage/community-plugins</a></strong></summary>
 
 - [fix(copilot-backend): compute rolling active users for zero-activity days in scoped queries](https://github.com/backstage/community-plugins/pull/12610)
-- [fix(tech-insights-maturity): link System, Domain, and Group entities to /maturity-summary](https://github.com/backstage/community-plugins/pull/12609)
+- [fix(tech-insights-maturity): mount entityMaturitySummaryContent at /maturity](https://github.com/backstage/community-plugins/pull/12609)
 
 </details>
 
