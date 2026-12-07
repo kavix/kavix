@@ -167,17 +167,17 @@
 </details>
 
 <details>
-<summary><strong><a href="https://github.com/openchoreo/openchoreo.github.io">openchoreo/openchoreo.github.io</a></strong></summary>
+<summary><strong><a href="https://github.com/openchoreo/sample-gitops">openchoreo/sample-gitops</a></strong></summary>
 
-- [docs(authz): update available actions and default roles (#4683)](https://github.com/openchoreo/openchoreo.github.io/pull/857)
-- [docs: add migration note for default-httplistenerpolicy Helm ownership conflict](https://github.com/openchoreo/openchoreo.github.io/pull/751)
+- [refactor(doclet): migrate postgres and nats components to resources](https://github.com/openchoreo/sample-gitops/pull/46)
 
 </details>
 
 <details>
-<summary><strong><a href="https://github.com/openchoreo/sample-gitops">openchoreo/sample-gitops</a></strong></summary>
+<summary><strong><a href="https://github.com/openriti-platform/openriti-platform.github.io">openriti-platform/openriti-platform.github.io</a></strong></summary>
 
-- [refactor(doclet): migrate postgres and nats components to resources](https://github.com/openchoreo/sample-gitops/pull/46)
+- [docs(authz): update available actions and default roles (#4683)](https://github.com/openriti-platform/openriti-platform.github.io/pull/857)
+- [docs: add migration note for default-httplistenerpolicy Helm ownership conflict](https://github.com/openriti-platform/openriti-platform.github.io/pull/751)
 
 </details>
 
