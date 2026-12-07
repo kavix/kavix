@@ -49,6 +49,7 @@
 <details>
 <summary><strong><a href="https://github.com/kubernetes-sigs/kueue">kubernetes-sigs/kueue</a></strong></summary>
 
+- [Tests: use dedicated error in raycluster GetError test](https://github.com/kubernetes-sigs/kueue/pull/20532)
 - [[release-0.20] Tests: reuse BeInvalidErrorWithMessage across core webhook tests](https://github.com/kubernetes-sigs/kueue/pull/20517)
 - [Tests: reuse BeInvalidErrorWithMessage across core webhook tests](https://github.com/kubernetes-sigs/kueue/pull/20432)
 - [DRA: clean up firstAvailable claim charges and integration suite name](https://github.com/kubernetes-sigs/kueue/pull/20428)
@@ -108,6 +109,13 @@
 </details>
 
 #### Developer Platforms & IDP
+
+<details>
+<summary><strong><a href="https://github.com/backstage/backstage">backstage/backstage</a></strong></summary>
+
+- [test(cli-module-build): add unit tests for createDistWorkspace](https://github.com/backstage/backstage/pull/37357)
+
+</details>
 
 <details>
 <summary><strong><a href="https://github.com/backstage/community-plugins">backstage/community-plugins</a></strong></summary>
