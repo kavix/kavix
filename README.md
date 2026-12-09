@@ -174,10 +174,10 @@
 </details>
 
 <details>
-<summary><strong><a href="https://github.com/openriti-platform/openriti-platform.github.io">openriti-platform/openriti-platform.github.io</a></strong></summary>
+<summary><strong><a href="https://github.com/openriti-platform/website">openriti-platform/website</a></strong></summary>
 
-- [docs(authz): update available actions and default roles (#4683)](https://github.com/openriti-platform/openriti-platform.github.io/pull/857)
-- [docs: add migration note for default-httplistenerpolicy Helm ownership conflict](https://github.com/openriti-platform/openriti-platform.github.io/pull/751)
+- [docs(authz): update available actions and default roles (#4683)](https://github.com/openriti-platform/website/pull/857)
+- [docs: add migration note for default-httplistenerpolicy Helm ownership conflict](https://github.com/openriti-platform/website/pull/751)
 
 </details>
 
