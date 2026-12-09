@@ -49,6 +49,8 @@
 <details>
 <summary><strong><a href="https://github.com/kubernetes-sigs/kueue">kubernetes-sigs/kueue</a></strong></summary>
 
+- [cleanup: inline admittedCPUWorkload in scheduler_afs_test.go](https://github.com/kubernetes-sigs/kueue/pull/20799)
+- [🧹 Always verify TAS admission-check wait-time metrics](https://github.com/kubernetes-sigs/kueue/pull/20773)
 - [Tests: use dedicated error in raycluster GetError test](https://github.com/kubernetes-sigs/kueue/pull/20532)
 - [[release-0.20] Tests: reuse BeInvalidErrorWithMessage across core webhook tests](https://github.com/kubernetes-sigs/kueue/pull/20517)
 - [Tests: reuse BeInvalidErrorWithMessage across core webhook tests](https://github.com/kubernetes-sigs/kueue/pull/20432)
@@ -113,6 +115,7 @@
 <details>
 <summary><strong><a href="https://github.com/backstage/backstage">backstage/backstage</a></strong></summary>
 
+- [backend-app-api: support exit on startup failure](https://github.com/backstage/backstage/pull/37423)
 - [test(cli-module-build): add unit tests for createDistWorkspace](https://github.com/backstage/backstage/pull/37357)
 
 </details>
@@ -352,13 +355,6 @@
 </details>
 
 <details>
-<summary><strong><a href="https://github.com/clencyc/LiveEdit">clencyc/LiveEdit</a></strong></summary>
-
-- [docs: add contributing guidelines and github templates](https://github.com/clencyc/LiveEdit/pull/20)
-
-</details>
-
-<details>
 <summary><strong><a href="https://github.com/kuberay-project/kuberay">kuberay-project/kuberay</a></strong></summary>
 
 - [ray-operator: remove ineffective clearing of WorkersToDelete](https://github.com/kuberay-project/kuberay/pull/5209)
@@ -425,6 +421,13 @@
 <summary><strong><a href="https://github.com/niro1-1/notebook-utils">niro1-1/notebook-utils</a></strong></summary>
 
 - [feat: implement rate limiting and unit tests for failure scenarios (#32)](https://github.com/niro1-1/notebook-utils/pull/67)
+
+</details>
+
+<details>
+<summary><strong><a href="https://github.com/Open-Source-Projects-KE/LiveEdit">Open-Source-Projects-KE/LiveEdit</a></strong></summary>
+
+- [docs: add contributing guidelines and github templates](https://github.com/Open-Source-Projects-KE/LiveEdit/pull/20)
 
 </details>
 
