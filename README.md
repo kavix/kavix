@@ -402,6 +402,20 @@
 </details>
 
 <details>
+<summary><strong><a href="https://github.com/Maleesha101/mahasona-vr">Maleesha101/mahasona-vr</a></strong></summary>
+
+- [Update README to remove guidelines and next steps](https://github.com/Maleesha101/mahasona-vr/pull/22)
+- [Publish Docker image to GHCR](https://github.com/Maleesha101/mahasona-vr/pull/21)
+- [Refactor GitHub Actions workflow for GitHub Pages deployment](https://github.com/Maleesha101/mahasona-vr/pull/20)
+- [Update cover.css](https://github.com/Maleesha101/mahasona-vr/pull/19)
+- [Delete docs/screenshots directory](https://github.com/Maleesha101/mahasona-vr/pull/17)
+- [Optimize mobile gameplay and controls](https://github.com/Maleesha101/mahasona-vr/pull/15)
+- [Remove comment from test-cover.mjs](https://github.com/Maleesha101/mahasona-vr/pull/14)
+- [Add Docker and GitHub Pages deployment](https://github.com/Maleesha101/mahasona-vr/pull/13)
+
+</details>
+
+<details>
 <summary><strong><a href="https://github.com/medusa-ecsc/Medusa-2.0">medusa-ecsc/Medusa-2.0</a></strong></summary>
 
 - [fix: Fix Docker and workflow issues for successful deployment](https://github.com/medusa-ecsc/Medusa-2.0/pull/26)
