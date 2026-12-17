@@ -98,6 +98,9 @@
 <details>
 <summary><strong><a href="https://github.com/kubernetes/kubernetes">kubernetes/kubernetes</a></strong></summary>
 
+- [client-go: opt in to delete and add when a relist changes UID](https://github.com/kubernetes/kubernetes/pull/145062)
+- [gc: preserve solid ownerReference sharing UID with dangling reference](https://github.com/kubernetes/kubernetes/pull/145059)
+- [kubectl: skip kuberc Apply for kuberc management commands](https://github.com/kubernetes/kubernetes/pull/145057)
 - [test: prevent flaking in TestWebhookConverter due to missing default delegate](https://github.com/kubernetes/kubernetes/pull/142831)
 - [kubelet: improve init container startup status visibility](https://github.com/kubernetes/kubernetes/pull/141693)
 
@@ -463,6 +466,7 @@
 <details>
 <summary><strong><a href="https://github.com/Qiskit/qiskit-serverless">Qiskit/qiskit-serverless</a></strong></summary>
 
+- [Update pinned Docker workload dependencies](https://github.com/Qiskit/qiskit-serverless/pull/2745)
 - [gateway: complete QUEUED jobs test in scheduler management commands (#2718)](https://github.com/Qiskit/qiskit-serverless/pull/2719)
 - [Docs: fix broken links in README.md (#2716)](https://github.com/Qiskit/qiskit-serverless/pull/2717)
 - [client: add unit tests for decorators, enums, loggers, and exception (#2714)](https://github.com/Qiskit/qiskit-serverless/pull/2715)
