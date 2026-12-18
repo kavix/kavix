@@ -141,41 +141,41 @@
 </details>
 
 <details>
-<summary><strong><a href="https://github.com/openchoreo/backstage-plugins">openchoreo/backstage-plugins</a></strong></summary>
-
-- [fix(workflows-ui): surface pre-Argo failure status and conditions in UI](https://github.com/openchoreo/backstage-plugins/pull/852)
-- [fix(permission-policy): preserve scoped capability paths for catalog entity visibility](https://github.com/openchoreo/backstage-plugins/pull/767)
-- [feat: add SonarQube integration to entity pages](https://github.com/openchoreo/backstage-plugins/pull/662)
-- [feat(observability): make project-level log component names clickable](https://github.com/openchoreo/backstage-plugins/pull/643)
-
-</details>
-
-<details>
-<summary><strong><a href="https://github.com/openchoreo/openchoreo">openchoreo/openchoreo</a></strong></summary>
-
-- [fix(api): surface pre-Argo failure status in API response](https://github.com/openchoreo/openchoreo/pull/4923)
-- [feat(api): register portal-assistant:invoke and add chart roles validation test (#4683)](https://github.com/openchoreo/openchoreo/pull/4722)
-- [fix: exclude agent connections from selection after GOAWAY is sent](https://github.com/openchoreo/openchoreo/pull/4594)
-- [feat(api): support per-trigger cronjob arguments](https://github.com/openchoreo/openchoreo/pull/4577)
-- [fix(controller): clean up orphaned ProjectRelease snapshots on Project deletion](https://github.com/openchoreo/openchoreo/pull/4406)
-- [fix(controller): add container ports so workloads can be targeted by name](https://github.com/openchoreo/openchoreo/pull/4382)
-- [feat(cli): add resource to occ config context scope](https://github.com/openchoreo/openchoreo/pull/4145)
-- [feat(helm): enable WebSocket upgrades by default on KGateway](https://github.com/openchoreo/openchoreo/pull/4080)
-- [fix(helm): gate KGateway TrafficPolicies on gatewayClassName](https://github.com/openchoreo/openchoreo/pull/4079)
-- [feat(helm): enable WebSocket upgrades by default on KGateway](https://github.com/openchoreo/openchoreo/pull/4078)
-- [feat(helm): enable WebSocket upgrades by default on KGateway](https://github.com/openchoreo/openchoreo/pull/4076)
-- [feat(helm): enable WebSocket upgrades by default on KGateway](https://github.com/openchoreo/openchoreo/pull/4075)
-- [Rename ReleaseBinding to ComponentReleaseBinding](https://github.com/openchoreo/openchoreo/pull/4072)
-- [fix(controller): cascade Resource deletions and surface precise finalize statuses](https://github.com/openchoreo/openchoreo/pull/3917)
-- [feat(helm): make gatewayClassName configurable in control and observability planes](https://github.com/openchoreo/openchoreo/pull/3915)
-- [fix(controller): set workflow failed condition on validation failure](https://github.com/openchoreo/openchoreo/pull/3877)
-
-</details>
-
-<details>
 <summary><strong><a href="https://github.com/openchoreo/sample-gitops">openchoreo/sample-gitops</a></strong></summary>
 
 - [refactor(doclet): migrate postgres and nats components to resources](https://github.com/openchoreo/sample-gitops/pull/46)
+
+</details>
+
+<details>
+<summary><strong><a href="https://github.com/openriti-platform/backstage-plugins">openriti-platform/backstage-plugins</a></strong></summary>
+
+- [fix(workflows-ui): surface pre-Argo failure status and conditions in UI](https://github.com/openriti-platform/backstage-plugins/pull/852)
+- [fix(permission-policy): preserve scoped capability paths for catalog entity visibility](https://github.com/openriti-platform/backstage-plugins/pull/767)
+- [feat: add SonarQube integration to entity pages](https://github.com/openriti-platform/backstage-plugins/pull/662)
+- [feat(observability): make project-level log component names clickable](https://github.com/openriti-platform/backstage-plugins/pull/643)
+
+</details>
+
+<details>
+<summary><strong><a href="https://github.com/openriti-platform/openriti">openriti-platform/openriti</a></strong></summary>
+
+- [fix(api): surface pre-Argo failure status in API response](https://github.com/openriti-platform/openriti/pull/4923)
+- [feat(api): register portal-assistant:invoke and add chart roles validation test (#4683)](https://github.com/openriti-platform/openriti/pull/4722)
+- [fix: exclude agent connections from selection after GOAWAY is sent](https://github.com/openriti-platform/openriti/pull/4594)
+- [feat(api): support per-trigger cronjob arguments](https://github.com/openriti-platform/openriti/pull/4577)
+- [fix(controller): clean up orphaned ProjectRelease snapshots on Project deletion](https://github.com/openriti-platform/openriti/pull/4406)
+- [fix(controller): add container ports so workloads can be targeted by name](https://github.com/openriti-platform/openriti/pull/4382)
+- [feat(cli): add resource to occ config context scope](https://github.com/openriti-platform/openriti/pull/4145)
+- [feat(helm): enable WebSocket upgrades by default on KGateway](https://github.com/openriti-platform/openriti/pull/4080)
+- [fix(helm): gate KGateway TrafficPolicies on gatewayClassName](https://github.com/openriti-platform/openriti/pull/4079)
+- [feat(helm): enable WebSocket upgrades by default on KGateway](https://github.com/openriti-platform/openriti/pull/4078)
+- [feat(helm): enable WebSocket upgrades by default on KGateway](https://github.com/openriti-platform/openriti/pull/4076)
+- [feat(helm): enable WebSocket upgrades by default on KGateway](https://github.com/openriti-platform/openriti/pull/4075)
+- [Rename ReleaseBinding to ComponentReleaseBinding](https://github.com/openriti-platform/openriti/pull/4072)
+- [fix(controller): cascade Resource deletions and surface precise finalize statuses](https://github.com/openriti-platform/openriti/pull/3917)
+- [feat(helm): make gatewayClassName configurable in control and observability planes](https://github.com/openriti-platform/openriti/pull/3915)
+- [fix(controller): set workflow failed condition on validation failure](https://github.com/openriti-platform/openriti/pull/3877)
 
 </details>
 
