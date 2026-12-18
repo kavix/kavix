@@ -141,13 +141,6 @@
 </details>
 
 <details>
-<summary><strong><a href="https://github.com/openchoreo/sample-gitops">openchoreo/sample-gitops</a></strong></summary>
-
-- [refactor(doclet): migrate postgres and nats components to resources](https://github.com/openchoreo/sample-gitops/pull/46)
-
-</details>
-
-<details>
 <summary><strong><a href="https://github.com/openriti-platform/backstage-plugins">openriti-platform/backstage-plugins</a></strong></summary>
 
 - [fix(workflows-ui): surface pre-Argo failure status and conditions in UI](https://github.com/openriti-platform/backstage-plugins/pull/852)
@@ -176,6 +169,13 @@
 - [fix(controller): cascade Resource deletions and surface precise finalize statuses](https://github.com/openriti-platform/openriti/pull/3917)
 - [feat(helm): make gatewayClassName configurable in control and observability planes](https://github.com/openriti-platform/openriti/pull/3915)
 - [fix(controller): set workflow failed condition on validation failure](https://github.com/openriti-platform/openriti/pull/3877)
+
+</details>
+
+<details>
+<summary><strong><a href="https://github.com/openriti-platform/sample-gitops">openriti-platform/sample-gitops</a></strong></summary>
+
+- [refactor(doclet): migrate postgres and nats components to resources](https://github.com/openriti-platform/sample-gitops/pull/46)
 
 </details>
 
