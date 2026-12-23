@@ -118,6 +118,10 @@
 <details>
 <summary><strong><a href="https://github.com/backstage/backstage">backstage/backstage</a></strong></summary>
 
+- [docs: complete the custom root lifecycle service example](https://github.com/backstage/backstage/pull/37879)
+- [docs: show Backend.start() as a Promise API](https://github.com/backstage/backstage/pull/37878)
+- [backend-defaults: cover scheduler janitor startup outside test env](https://github.com/backstage/backstage/pull/37874)
+- [backend-app-api: cover process error handlers on startup failure](https://github.com/backstage/backstage/pull/37872)
 - [backend-app-api: support exit on startup failure](https://github.com/backstage/backstage/pull/37423)
 - [test(cli-module-build): add unit tests for createDistWorkspace](https://github.com/backstage/backstage/pull/37357)
 
